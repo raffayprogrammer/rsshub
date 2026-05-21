@@ -32,7 +32,7 @@ jobs:
 
       - name: Find similar issues with AI (MCP)
         id: inference
-        uses: actions/ai-inference@5022b33bc1431add9b2831934daf8147a2ad9331 # v2.0.2
+        uses: actions/ai-inference@17ff458cb182449bbb2e43701fcd98f6af8f6570 # v2.1.0
         with:
           prompt-file: ./.github/prompts/similar_issues.prompt.yml
           input: |
